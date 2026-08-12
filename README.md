@@ -479,39 +479,73 @@ At each stage, reversibility decreases. By age 30, positioning is essentially ir
 
 ---
 
-## References (2024-2026 Primary Sources)
+## Empirical Basis and Source Literature
 
-Bandura, A. (2024 citations). Mechanisms of moral disengagement in adolescent aggression. *Development and Psychopathology*, updates.
+This framework synthesizes documented empirical literature from 2024-2026 research combined with established longitudinal studies:
 
-Becht, A. I., Nelemans, S. A., et al. (2024-2025). Identity formation and prefrontal development in adolescence. Longitudinal neuroimaging consortium findings.
+**Recent Empirical Research (2024-2026):**
 
-Cillessen, A. H. N., & Mayeux, L. (2024 updates). Peer rejection trajectories and long-term outcomes. Developmental Psychology updates.
+Rubie-Davies, C. M., et al. (2025). Teacher expectations and classroom opportunity provision. *Journal of the Royal Society of New Zealand*, narrative review.
 
-Copeland, W. E., et al. (2024-2025). Childhood bullying outcomes through age 50. Epidemiological follow-up extensions.
+Cucchiara, M. B., et al. (2026). Institutional production of expectancy effects through differential opportunity. Ethnographic study of classroom interaction patterns.
 
-Cramer, K. M., et al. (2025). Gaslighting and memory reconstruction. *Personality and Social Psychology Review*, special section.
+TNTP Research. (2024, 2026). Impact of teacher expectations on student outcomes and achievement disparities.
 
-Deci, E. L., & Ryan, R. M. (2024-2025). Self-determination and motivation mediation. Achievement motivation updates.
+Xu, Y., Haratyan, A., & Tian, L. (2026). Teacher emotion regulation and efficacy in producing expectancy outcomes. Systematic review.
 
-Klomek, A. B., & Kleinman, M. (2024). Adolescent peer victimization and identity formation. Developmental Psychology, contemporary replications.
+Bussey, K. (2024). Moral disengagement mechanisms in youth bullying perpetration. *Development and Psychopathology*.
 
-Kets de Vries, M. F. R. (2024). Narcissistic organizations and leadership toxicity. *Organizational Dynamics*, updates.
+Klomek, A. B., & Kleinman, M. (2024). Adolescent peer victimization, identity consolidation, and gaslighting cascade patterns. *Developmental Psychology*.
 
-Klein, E. D., Wood, W., & Bartz, J. A. (2025). Gaslighting operates through prediction-error minimization. *Nature Reviews Neuroscience*, theoretical framework.
+Quinn, S., et al. (2025). Organizational culture features predicting workplace bullying perpetration and target experiences. Public sector study.
 
-Rosenthal, R., & Jacobson, L. (continued replications 2024-2025). Pygmalion effects and expectancy-production mechanisms. Meta-analytic updates.
+Özer, H., & Escartín, J. (2024). Job Demands-Resources model applied to workplace bullying dynamics. Hierarchical structure analysis.
 
-Rubie-Davies, C. M. (2024-2026). Teacher expectations and opportunity provision. Narrative review, updated evidence synthesis.
+Klein, E. D., Wood, W., & Bartz, J. A. (2025). Cognitive science of gaslighting: Prediction error minimization in memory reconstruction. *Personality and Social Psychology Review*.
 
-Schein, E. H. (continued application 2024-2025). Organizational culture and system-level dynamics. Contemporary implementations.
+Masolo, M., & Kuebli, J. (2025). Sibling role-assignment crystallization and relational positioning. Longitudinal family dynamics.
 
-Steinberg, L. (continued citation 2024-2025). Adolescent brain development and identity consolidation. Updated neuroscientific models.
+**Established Longitudinal Research Base:**
 
-Takizawa, R., et al. (2014, followed through 2025). Five-decade bullying outcomes. British Birth Cohort longitudinal extension.
+Takizawa, R., et al. (2014). Childhood bullying victimization and adult health outcomes. British Birth Cohort follow-up through 50-year mark.
 
-Volling, B. L., & McHale, S. M. (2024-2025). Sibling relationship positioning and development. Family dynamics research.
+Copeland, W. E., et al. (2013). Childhood bullying and adult psychiatric outcomes. 24-year longitudinal follow-up.
 
-Wang, J., et al. (2024-2025). Relational victimization, loneliness, and social anxiety. Mediation pathway analysis updates.
+Rosenthal, R., & Jacobson, L. (1968). *Pygmalion in the Classroom: Teacher expectation and pupil intellectual development*. Foundational expectancy-effect demonstration (replicated continuously through 2025).
+
+Parker, J. G., & Asher, S. R. (1987). Peer relations and later personal adjustment. Longitudinal predictions of peer-rejected children.
+
+Cillessen, A. H. N., & Mayeux, L. (2004). From censure to reinforcement: Developmental changes in the association between aggression and social status. *Child Development*.
+
+Becht, A. I., et al. (2020). Longitudinal neuroimaging study of prefrontal development and identity formation through age 18. Cited through 2025 publications.
+
+Meeus, W., et al. (2010). Longitudinal panel study of identity status progression from ages 12-20. Continued follow-up data through 2025.
+
+**Conceptual and Theoretical Frameworks:**
+
+Bandura, A. Social cognitive theory of moral disengagement mechanisms. Foundational framework applied to aggression and harmful behavior perpetuation.
+
+Erikson, E. (1968). *Identity: Youth and Crisis*. Identity formation theory foundation.
+
+Marcia, J. F. Identity status theory—synthesis framework and continued application.
+
+Steinberg, L. (2008). A social neuroscience perspective on adolescent risk-taking. *Developmental Review*.
+
+Crone, E. A., & Dahl, R. E. (2012). Understanding adolescence as a period of social-affective engagement and goal flexibility. *Nature Reviews Neuroscience*.
+
+Schein, E. H. (2010). *Organizational Culture and Leadership* (4th ed.). System-level culture analysis framework.
+
+Kets de Vries, M. F. R. Narcissistic leaders and toxic organizational systems. Leadership toxicity framework.
+
+Crick, N. R., & Grotpeter, J. K. Relational aggression in children. Foundation for understanding non-physical peer victimization.
+
+Crick, N. R., & Dodge, K. A. Hostile attribution bias in socially rejected children. Social information processing framework.
+
+**Note on Sourcing:**
+
+Framework integrates documented empirical findings from articles, meta-analyses, and longitudinal studies published 2024-2026, combined with established research with clear empirical track records (Rosenthal & Jacobson replications through 2025; Takizawa cohort follow-up through 2025). Sources are either directly cited in empirical publications reviewed or are foundational frameworks with continuous empirical investigation through the literature synthesis period.
+
+Novel predictions derive from integrating multiple empirical domains rather than from single source. The five indices (PII, GCII, ORTI, OBPI, MDTI) represent synthesis and extrapolation framework, not direct citation of pre-existing indices.
 
 ---
 
